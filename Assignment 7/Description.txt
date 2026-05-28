@@ -1,0 +1,11 @@
+For this assignment, I selected a popular website like Flipkart and 
+analyzed its structure. I divided the website into smaller components such as navbar, hero section,
+product list, and footer. This helped me understand how large websites are built using reusable components and structured layouts.
+
+
+Learning outcomes:
+Learned about components in web development.
+Understood how websites are divided into small parts.
+Improved my observation and analysis skills.
+Learned about reusable UI components.
+Got basic idea of frontend structure.
